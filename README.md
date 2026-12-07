@@ -171,12 +171,12 @@ The following values are taken from the supplied Vivado implementation reports. 
 | Routing contribution | 1.648 ns |
 | Worst hold slack | +0.253 ns |
 
-These timing figures are reported for the constraints in the supplied project; they do not establish an independently measured maximum operating frequency.
+These timing figures are reported for the constraints in the supplied project; they do not establish an independently measured maximum operating frequency
 
 ## Design Notes
 
-- Piece columns use signed arithmetic to handle the left boundary correctly.
-- A spawn-cycle guard avoids checking game over against a stale piece position.
-- The preview queue accounts for the LFSR output latency before capturing the next piece.
-- The LFSR's value 7 is folded to 0 to select from seven piece types. This introduces a small distribution bias; the generator is not a seven-bag randomizer.
-- The session high score is held in FPGA registers and is not retained across reset, power loss, or reprogramming.
+- Piece columns use signed arithmetic to handle the left boundary correctly
+- A spawn-cycle guard avoids checking game over against a stale piece position
+- The preview queue accounts for the LFSR output latency before capturing the next piece
+- The LFSR's value 7 is folded to 0 to select from seven piece types. This introduces a small distribution bias; the generator is not a seven-bag randomizer
+- The session high score is held in FPGA registers and is not retained across reset, power loss, or reprogramming
